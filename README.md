@@ -74,3 +74,8 @@ In progress — modular directories for configuration, data ingestion, vector st
 
 ## 6. License
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for full details.
+
+## 4. Run the FastAPI server
+```bash
+uvicorn main:app --reload --host 0.0.0.0 --port 5000
+```
